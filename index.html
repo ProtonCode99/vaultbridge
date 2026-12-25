@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VaultBridge — Gemini Notebook, Claude &amp; ChatGPT nach Obsidian, Anki &amp; Notion</title>
+  <meta name="description" content="Exportiere und synchronisiere Notizen, Codebloecke und Mindmaps aus Gemini Notebook (ehem. NotebookLM), Claude und ChatGPT lokal in deinen Obsidian-Vault (.md & .canvas), Anki und Notion." />
+  <link rel="canonical" href="https://vaultbridge.buyintel.de/" />
+  <style>
+    :root { --bg:#0b1020; --card:#131a33; --border:#27325c; --txt:#eef2ff; --muted:#a5b4fc; --acc:#10b981; --ind:#6366f1; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); line-height:1.55; }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--border); flex-wrap:wrap; gap:12px; }
+    .brand { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; }
+    .badge { background:#064e3b; color:#6ee7b7; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:600; }
+    .hero { text-align:center; padding:52px 0 36px; }
+    .hero h1 { font-size:clamp(28px, 4.4vw, 44px); line-height:1.15; margin:14px 0 16px; }
+    .hero p { max-width:730px; margin:0 auto 28px; color:#cbd5e1; font-size:17.5px; }
+    .cta-row { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
+    .btn { padding:13px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; display:inline-block; }
+    .btn-primary { background:var(--acc); color:#042f2e; }
+    .btn-sec { background:var(--card); color:var(--txt); border:1px solid var(--border); }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit, minmax(285px, 1fr)); gap:20px; margin-top:34px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px; display:flex; flex-direction:column; }
+    .card.highlight { border:2px solid var(--acc); box-shadow:0 0 28px rgba(16,185,129,0.12); }
+    .card.b2b { border:2px solid var(--ind); }
+    .price { font-size:33px; font-weight:800; margin:10px 0 4px; }
+    .price span { font-size:14.5px; font-weight:400; color:#94a3b8; }
+    ul.feat { padding-left:18px; margin:16px 0 24px; flex:1; color:#dbeafe; font-size:14.5px; }
+    ul.feat li { margin-bottom:8px; }
+    footer { margin-top:60px; padding-top:24px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:13.5px; color:#94a3b8; }
+    footer a { color:#cbd5e1; text-decoration:none; margin-right:16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span style="color:var(--acc);">V</span> VaultBridge <span class="badge">Local-First · Manifest V3</span></div>
+      <nav>
+        <a href="#preise" style="color:#cbd5e1;text-decoration:none;margin-right:16px;font-size:14px;">Preise (Privat &amp; Business)</a>
+        <a href="./downloads/vaultbridge-pro-bridge-v0.2.0.zip" style="color:#6ee7b7;text-decoration:none;margin-right:16px;font-size:14px;">Pro-Bridge Starter</a>
+        <a href="#preise" class="btn btn-sec" style="padding:8px 14px;font-size:13px;">Chrome Extension</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Fuer Gemini Notebook (ehem. NotebookLM), Gemini, Claude &amp; ChatGPT</span>
+      <h1>KI-Notizen, Code &amp; Mindmaps direkt in Obsidian, Anki &amp; Notion speichern.</h1>
+      <p>Sauberes Markdown ohne Copy-Paste-Verluste: Starte direkt kostenlos im Browser oder verbinde die lokale Pro-Bridge fuer automatischen Obsidian-Vault- und <code>.canvas</code>-Sync auf deinem eigenen Rechner.</p>
+      <div class="cta-row">
+        <a href="./downloads/vaultbridge-cws-v0.2.0.zip" class="btn btn-primary">Kostenlos im Browser starten</a>
+        <a href="#preise" class="btn btn-sec">Privat- &amp; Business-Tarife vergleichen</a>
+      </div>
+    </section>
+
+    <section class="grid3">
+      <div class="card">
+        <h3>1. Saubere Struktur &amp; Codebloecke</h3>
+        <p style="color:#cbd5e1;font-size:14.5px;">Erhaelt Codebloecke samt Sprach-Kennzeichnung, Tabellen, verschachtelte Listen, YAML-Frontmatter und <code>[[Wikilinks]]</code> ohne UI-Ballast.</p>
+      </div>
+      <div class="card">
+        <h3>2. Mehrknoten-Obsidian-Canvas</h3>
+        <p style="color:#cbd5e1;font-size:14.5px;">Erzeugt neben der Markdown-Notiz strukturierte, farbcodierte <code>.canvas</code>-Wissensgraphen direkt in deinem lokalen Vault-Ordner.</p>
+      </div>
+      <div class="card">
+        <h3>3. Lokale Datenhoheit</h3>
+        <p style="color:#cbd5e1;font-size:14.5px;">Deine Notizen bleiben auf deinem Geraet: Kommunikation zwischen Browser und Desktop-Bridge laeuft lokal ueber <code>127.0.0.1</code> mit eigenem Bearer-Token.</p>
+      </div>
+    </section>
+
+    <h2 id="preise" style="text-align:center;margin-top:54px;font-size:28px;">Tarife fuer Privatkunden (B2C) &amp; Unternehmen (B2B)</h2>
+    <p style="text-align:center;color:#94a3b8;margin-top:4px;font-size:14.5px;">Zahlungsabwicklung, Steuerberechnung und Rechnungsbelege erfolgen ueber unseren Merchant of Record Polar.sh.</p>
+
+    <section class="grid3">
+      <div class="card">
+        <span class="badge" style="align-self:flex-start;background:#1e293b;color:#93c5fd;">Einstieg · Browser Free</span>
+        <h3 style="margin:12px 0 0;">VaultBridge Free</h3>
+        <div class="price">0 &euro; <span>/ dauerhaft</span></div>
+        <div style="font-size:12.5px;color:#94a3b8;">Direkt im Browser — ohne Desktop-Bridge</div>
+        <ul class="feat">
+          <li>Bis zu <strong>10 Markdown-Downloads pro Tag</strong></li>
+          <li>Gemini Notebook, Gemini, Claude &amp; ChatGPT</li>
+          <li>YAML-Frontmatter, Tabellen &amp; Code-Highlighting</li>
+          <li>Gezielter Auswahl-Export fuer markierte Passagen</li>
+        </ul>
+        <a href="./downloads/vaultbridge-cws-v0.2.0.zip" class="btn btn-sec" style="text-align:center;">Kostenlos laden</a>
+      </div>
+
+      <div class="card highlight">
+        <span class="badge" style="align-self:flex-start;">Privatkunden · B2C</span>
+        <h3 style="margin:12px 0 0;">Personal Pro</h3>
+        <div class="price">9 &euro; <span>/ Monat (oder 79 &euro;/Jahr)</span></div>
+        <div style="font-size:12.5px;color:#6ee7b7;">Inkl. gesetzl. MwSt. · monatlich kuendbar</div>
+        <ul class="feat">
+          <li><strong>Unbegrenzte Exporte</strong> ohne Tageslimit</li>
+          <li><strong>Direkter Obsidian-Vault-Sync</strong> inkl. SHA-256-Deduplizierung</li>
+          <li>Automatischer <strong>Mehrknoten-<code>.canvas</code>-Generator</strong></li>
+          <li><strong>Anki-Karteikarten (TSV)</strong> &amp; Notion-Bloecke JSON</li>
+          <li>1-Klick-Bridge-Starter fuer Win / macOS / Linux (<strong>bis zu 2 eigene Geraete</strong>)</li>
+        </ul>
+        <a id="checkout-b2c" href="mailto:kontakt@buyintel.de?subject=VaultBridge%20Personal%20Pro%20Zugang" class="btn btn-primary" style="text-align:center;">Personal Pro freischalten</a>
+      </div>
+
+      <div class="card b2b">
+        <span class="badge" style="align-self:flex-start;background:#312e81;color:#c7d2fe;">Teams &amp; Gewerbe · B2B</span>
+        <h3 style="margin:12px 0 0;">Business / Team Pro</h3>
+        <div class="price">24 &euro; <span>/ Monat (oder 199 &euro;/Jahr)</span></div>
+        <div style="font-size:12.5px;color:#a5b4fc;">Firmenrechnung mit USt-IdNr.-Feld via Polar.sh</div>
+        <ul class="feat">
+          <li>Alle Funktionen aus <strong>Personal Pro</strong></li>
+          <li>Team-Lizenz fuer <strong>bis zu 5 Geraete / Seats</strong></li>
+          <li><strong>Gewerbliche Nutzungslizenz</strong> fuer Agenturen, Kanzleien &amp; Beratung</li>
+          <li>Lokale Loopback-Verarbeitung ohne Drittanbieter-Cloudspeicher</li>
+          <li>Priorisierte Selektor-Updates bei Plattform-Aenderungen</li>
+        </ul>
+        <a id="checkout-b2b" href="mailto:kontakt@buyintel.de?subject=VaultBridge%20Business%20Pro%20Lizenz" class="btn btn-sec" style="text-align:center;border-color:var(--ind);background:#1e1b4b;">Business Pro buchen</a>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 VaultBridge (vaultbridge.buyintel.de) · Ein Projekt unter BuyIntel</div>
+      <div>
+        <a href="./impressum.html">Impressum (&sect; 5 DDG)</a>
+        <a href="./datenschutz.html">Datenschutz</a>
+        <a href="./terms.html">Lizenz- &amp; Erstattungsbedingungen</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
