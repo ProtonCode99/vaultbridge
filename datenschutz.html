@@ -14,19 +14,19 @@
     E-Mail: <a href="mailto:kontakt@buyintel.de" style="color:#34d399;">kontakt@buyintel.de</a> · Telefon: +49 (0) 5202 9244977
   </p>
 
-  <h2>2. Funktionsweise der Browser-Erweiterung &amp; lokalen Desktop-Bridge</h2>
+  <h2>2. Lokale Funktionsweise der Browser-Erweiterung &amp; Desktop-Bridge</h2>
   <p>
-    Die Chrome-Erweiterung <strong>VaultBridge</strong> verarbeitet Seiteninhalte auf den freigegebenen Plattformen (Gemini Notebook, Google Gemini, Claude, ChatGPT) erst dann, wenn der Nutzer aktiv den Export im Erweiterungs-Popup ausloest. Die erzeugten Exporte werden direkt lokal im Browser gespeichert oder ueber die lokale Loopback-Schnittstelle (<code>127.0.0.1</code>) an einen vom Nutzer selbst gestarteten lokalen Dienst auf demselben Endgeraet uebergeben. Eine Uebertragung von Notiz- oder Chatinhalten an Server des Anbieters findet nicht statt (Art. 6 Abs. 1 lit. b DSGVO). Einstellungen wie das gewaehlte Exportformat und der Tageszaehler werden ausschliesslich lokal im Browser (<code>chrome.storage.local</code>) abgelegt.
+    Die Chrome-Erweiterung <strong>VaultBridge</strong> verarbeitet Inhalte auf den freigegebenen Plattformen (Gemini Notebook, Google Gemini, Claude, ChatGPT) erst dann, wenn der Nutzer aktiv den Export im Erweiterungs-Popup ausloest. Erzeugte Dateien werden direkt lokal im Browser gespeichert oder ueber die lokale Loopback-Schnittstelle (<code>127.0.0.1</code>) an die eigene Desktop-Bridge des Nutzers uebergeben. Es erfolgt keine Uebertragung von Notiz- oder Chatinhalten an Server des Anbieters (Art. 6 Abs. 1 lit. b DSGVO).
   </p>
 
   <h2>3. Bereitstellung der Website &amp; Server-Logfiles</h2>
   <p>
-    Diese Website wird als statische Seite ueber GitHub Pages (GitHub Inc.) unter Einbindung der DNS-Infrastruktur von IONOS bereitgestellt. Beim Aufruf von <code>vaultbridge.buyintel.de</code> werden technisch erforderliche Verbindungsdaten (IP-Adresse, Datum und Uhrzeit des Abrufs, angeforderte Datei, Browsertyp/Betriebssystem) in Server-Logfiles verarbeitet, um die Auslieferung und Betriebssicherheit der Website zu gewaehrleisten (Art. 6 Abs. 1 lit. f DSGVO). Es werden auf dieser Website keine Tracking-Cookies gesetzt.
+    Diese Website wird als statische Seite ueber GitHub Pages (GitHub, Inc.) unter Einbindung der DNS-Infrastruktur von IONOS bereitgestellt. Beim Aufruf von <code>vaultbridge.buyintel.de</code> werden technisch erforderliche Verbindungsdaten (IP-Adresse, Zeitpunkt, angeforderte Ressource, User-Agent) in Server-Logfiles verarbeitet, um Auslieferung und Betriebssicherheit zu gewaehrleisten (Art. 6 Abs. 1 lit. f DSGVO). Es werden keine Tracking-Cookies gesetzt.
   </p>
 
-  <h2>4. Kontaktaufnahme per E-Mail</h2>
+  <h2>4. Zahlungsabwicklung &amp; Lizenzschluessel-Pruefung via Polar.sh</h2>
   <p>
-    Wenn Sie uns per E-Mail (z. B. fuer Support oder eine unverbindliche Early-Access-Anfrage) kontaktieren, werden Ihre Angaben zur Bearbeitung der Anfrage verarbeitet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und geloescht, sobald keine gesetzlichen Aufbewahrungspflichten mehr bestehen.
+    Beim Erwerb eines kostenpflichtigen Abonnements (Personal Pro / Business Pro) wird der Nutzer auf den Checkout unseres Merchant of Record <strong>Polar Software, Inc. (Polar.sh)</strong> weitergeleitet, der die Bestell-, Zahlungs- und Steuerdaten eigenverantwortlich zur Vertragsabwicklung verarbeitet. Zur technischen Freischaltung der lokalen Desktop-Bridge wird ausschliesslich der eingegebene Lizenzschluessel (ohne Notizinhalte) mit der Lizenzschnittstelle von Polar abgeglichen und der Status fuer bis zu 24 Stunden lokal zwischengespeichert (Art. 6 Abs. 1 lit. b DSGVO).
   </p>
 
   <h2>5. Ihre Rechte als betroffene Person</h2>
